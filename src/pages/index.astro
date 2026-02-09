@@ -1,0 +1,37 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../css/styles.css';
+import Boto from '../components/Boto.astro';
+import Card from '../components/Card.astro';
+import cvData from "../../data/cv.json";
+
+const proyectos = cvData.projects;
+---
+
+<Layout>
+
+  <h1 class="titulo">Hola, soc César</h1>
+  <h2 class="textind">Aquest és el meu portfoli fet amb Astro</h2>
+
+  <div class="cta">
+    <Boto texto="Més informació" enlace="/informacio" /> 
+  </div>
+
+  <hr class="separator" />
+
+  <section class="projects">
+    <h2>Projectes personals</h2>
+
+  <div class="grid">
+  {proyectos.map((p) => (
+    <Card
+      title={p.name}
+      description={p.description}
+      image={p.image}
+      alt={p.alt ?? `Imatge del projecte ${p.name}`}
+    />
+  ))}
+</div>
+  </section>
+
+</Layout>

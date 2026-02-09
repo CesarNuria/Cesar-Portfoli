@@ -1,0 +1,26 @@
+---
+import Navegacio from '../components/Navegacio.astro';
+import Peu from '../components/Peu.astro';
+---
+
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cesar Andres - Portfoli</title>
+  </head>
+  <body>
+    <Navegacio />
+    <nav>
+    <ul>
+      <li><a href="/">Inici</a></li>
+     <li><a href="/informacio">Informacio</a></li>
+      <li><a href="/escrits">Escrits</a></li>
+      <li><a href="/contacte">Contacte</a></li>
+    </ul>
+  </nav>
+      <main>
+        <slot />
+      </main>
+    <Peu />
+  </body>
+</html>

@@ -1,0 +1,52 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../css/styles.css';
+import Titol from '../components/Titol.astro';
+import Boto from '../components/Boto.astro';
+import Card from '../components/Card.astro';
+import cvData from "../../data/cv.json"
+import Hero from "../components/Hero.astro";
+
+const experiencias = cvData.experience;
+---
+
+<Layout>
+ 
+ <div class="hero-wrapper">
+    <h1>INFORMACIÓ</h1>
+    <hr>
+    
+    <Hero
+        name={cvData.name}
+        title={cvData.title}
+        summary={cvData.profile_summary}
+        email={cvData.contact.email}
+
+    />
+    
+</div>
+
+<section class="experiencies">
+  <h2>Experiències professionals</h2>
+
+  {experiencias.map(exp => (
+    <article class="experience-card">
+      <h3>{exp.position} - {exp.company}</h3>
+      <p><strong>Ubicació:</strong> {exp.location}</p>
+      <p><strong>Durada:</strong> {exp.duration}</p>
+      <ul>
+        {exp.responsibilities.map(res => (
+          <li>{res}</li>
+        ))}
+      </ul>
+    </article>
+  ))}
+</section>
+
+
+
+ 
+</Layout>
+
+
+  
