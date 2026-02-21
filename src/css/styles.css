@@ -173,3 +173,179 @@ nav ul li a:hover {
     margin-top: 0.5rem;
     padding-left: 1.5rem;
 }
+
+.card {
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid #ddd;
+}
+
+.project-page {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.project-page img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.project-page a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #0070f3;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.project-page a:hover {
+    background-color: #005bb5;
+}
+
+.not-found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 70vh;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.not-found h1 {
+    font-size: 6rem;
+    margin: 0;
+    color: #ff4d4d;
+}
+
+.not-found h2 {
+    font-size: 2rem;
+    margin: 0;
+    color: #333;
+}
+
+.not-found p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.not-found a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #0070f3;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.not-found a:hover {
+    background-color: #005bb5;
+}
+
+.contacto {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+
+.contacto h1 {
+    font-size: 3rem;
+    color: black;
+    margin-bottom: 0.5rem;
+}
+
+.contacto hr {
+    border: 1px solid #ddd;
+    margin-bottom: 2rem;
+}
+
+.contacto p {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.contact-card {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.contact-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #222;
+    text-align: center;
+}
+
+.contact-card p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+}
+
+.contact-card a {
+    color: #0070f3;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.contact-card a:hover {
+    color: #005bb5;
+}
+
+.escrits {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.escrits h1 {
+    font-size: 2.8rem;
+    color: black;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.escrits hr {
+    border: 1px solid #ddd;
+    margin-bottom: 1.5rem;
+}
+
+.post-card {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+.post-card h2 {
+    font-size: 1.6rem;
+    margin: 0;
+    color: #222;
+}
+
+.post-date {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0.4rem 0;
+}
+
+.post-card p {
+    font-size: 1rem;
+    color: #333;
+    margin-top: 0.6rem;
+}

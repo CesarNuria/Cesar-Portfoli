@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../css/styles.css';
+import cvData from '../../data/cv.json';
+import Hero from "../components/Hero.astro";
+import Titol from '../components/Titol.astro';
+import Boto from '../components/Boto.astro';
+import Card from '../components/Card.astro';    
+const posts = cvData.blog_posts;
+
+
+---
+<Layout>
+  <section class="escrits">
+    <h1>Escrits</h1>
+    <hr>
+
+    {posts.map((post) => (
+      <article class="post-card">
+        <h2>{post.title}</h2>
+        <p class="post-date">{post.date}</p>
+        <p>{post.summary}</p>
+      </article>
+    ))}
+  </section>
+</Layout>

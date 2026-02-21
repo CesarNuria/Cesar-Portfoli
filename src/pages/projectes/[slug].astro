@@ -1,0 +1,37 @@
+---
+import cvData from '../../../data/cv.json';
+import Layout from '../../layouts/Layout.astro';
+
+export async function getStaticPaths() {
+  return cvData.projects.map((p) => ({
+    params: { slug: p.id },
+  }));
+}
+
+const { slug } = Astro.params;
+const project = cvData.projects.find((p) => p.id === slug);
+
+if (!project) {
+  throw Astro.redirect('/404');
+}
+---
+
+<Layout>
+    <img
+  src={project.image}
+  alt={project.alt ?? project.name}
+  width="800"
+  height="450"
+  loading="lazy"
+/>
+  <article class="project-page">
+    <h1>{project.name}</h1>
+    <img src={project.image} alt={project.alt ?? project.name} />
+    <p>{project.description}</p>
+    {project.url && (
+      <a href={project.url} target="_blank" rel="noopener noreferrer">
+        Ver proyecto
+      </a>
+    )}
+  </article>
+</Layout>

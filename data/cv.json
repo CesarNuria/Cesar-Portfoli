@@ -69,32 +69,36 @@
         { "language": "Anglès", "level": "Avançat" }
     ],
     "projects": [{
+            "id": "taskmanager-app",
             "name": "TaskManager App",
             "description": "Aplicació de gestió de tasques amb React i Firebase.",
             "url": "https://taskmanager.dev",
-            "image": "/images/projecte-web.jpg",
+            "image": "/images/taskmanager.jpg",
             "alt": "Vista de la interfície d’una aplicació de gestió de tasques amb llista de tasques i opcions de control"
         },
         {
+            "id": "e-commerce-platform",
             "name": "E-commerce Platform",
             "description": "Plataforma de comerç electrònic desenvolupada amb Vue.js i Node.js.",
             "url": "https://ecommerce.example.com",
-            "image": "/images/projecte-web.jpg",
-            "alt": "Vista de la interfície d’una aplicació de gestió de tasques amb llista de tasques i opcions de control"
+            "image": "/images/ecommerce.jpg",
+            "alt": "Il·lustració explicant com funciona una plataforma de comerç electrònic"
         },
         {
+            "id": "blog-cms",
             "name": "Blog CMS",
             "description": "Sistema de gestió de continguts per blogs amb Astro i Markdown.",
             "url": "https://blogcms.dev",
-            "image": "/images/projecte-web.jpg",
-            "alt": "Vista de la interfície d’una aplicació de gestió de tasques amb llista de tasques i opcions de control"
+            "image": "/images/blogcms.jpg",
+            "alt": "Aplicació per gestionar tasques i organitzar activitats"
         },
         {
+            "id": "fitness-tracker",
             "name": "Fitness Tracker",
             "description": "Aplicació per monitoritzar entrenaments i progrés físic.",
             "url": "https://fitnesstracker.dev",
-            "image": "/images/projecte-web.jpg",
-            "alt": "Vista de la interfície d’una aplicació de gestió de tasques amb llista de tasques i opcions de control"
+            "image": "/images/fitnesstracker.jpg",
+            "alt": "Dispositiu de seguiment d'activitat física"
         }
     ],
     "blog_posts": [{
@@ -106,6 +110,16 @@
             "title": "Node.js i Express: Bones pràctiques per al desenvolupament d'APIs",
             "summary": "Guia completa per estructurar projectes Node.js de manera escalable i eficient.",
             "date": "20-01-2024"
+        },
+        {
+            "title": "Introducció a TypeScript: Beneficis per al teu projecte",
+            "summary": "Explorem els avantatges de TypeScript, com millorar la seguretat del codi i facilitar el manteniment a llarg termini.",
+            "date": "05-03-2024"
+        },
+        {
+            "title": "Com utilitzar Astro per crear webs ràpides",
+            "summary": "Guia pas a pas per començar amb Astro i construir pàgines web ràpides i modernes amb components reutilitzables.",
+            "date": "28-02-2024"
         }
     ]
 }

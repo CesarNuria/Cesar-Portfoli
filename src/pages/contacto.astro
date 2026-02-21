@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../css/styles.css';
+import cvData from '../../data/cv.json';
+import Hero from "../components/Hero.astro";
+import Titol from '../components/Titol.astro';
+import Boto from '../components/Boto.astro';
+import Card from '../components/Card.astro';    
+
+
+---
+<Layout>
+  <section class="contacto">
+    <h1>Contacte</h1>
+    <hr>
+    <p>Hola, soc <strong>César Andres Ibarra</strong> i pots contactarme aqui!!!</p>
+
+    <article class="contact-card">
+      <h2>Dades de contacte</h2>
+      <p><strong>Email:</strong> cesarandres.cefpnuria2@gmail.com</p>
+      <p><strong>Teléfono:</strong> +34 555 123 456</p>
+      <p><strong>Ubicación:</strong> Gavà, Catalunya</p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/CesarNuria" target="_blank">https://github.com/CesarNuria</a></p>
+      <p><strong>Netlify:</strong> <a href="https://app.netlify.com/teams/cesarandres-cefpnuria2/projects" target="_blank">https://app.netlify.com/teams/cesarandres-cefpnuria2/projects</a></p>
+    </article>
+  </section>
+</Layout>

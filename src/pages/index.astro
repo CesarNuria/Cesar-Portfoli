@@ -22,16 +22,17 @@ const proyectos = cvData.projects;
   <section class="projects">
     <h2>Projectes personals</h2>
 
-  <div class="grid">
-  {proyectos.map((p) => (
-    <Card
-      title={p.name}
-      description={p.description}
-      image={p.image}
-      alt={p.alt ?? `Imatge del projecte ${p.name}`}
-    />
-  ))}
-</div>
+    <div class="grid">
+      {proyectos.map((p) => (
+        <Card
+          title={p.name}
+          description={p.description}
+          image={p.image}
+          alt={p.alt ?? `Imatge del projecte ${p.name}`}
+          href={`/projectes/${p.id}`}
+        />
+      ))}
+    </div>
   </section>
 
 </Layout>

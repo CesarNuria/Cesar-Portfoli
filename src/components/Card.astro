@@ -4,17 +4,19 @@ interface Props {
   description?: string;
   image?: string;
   alt?: string;
+  href?: string; 
 }
 
 const {
-  title = "Títol per defecte",
-  description = "Descripció per defecte",
+  title = "Título por defecto",
+  description = "Descripción por defecto",
   image,
-  alt = ""
+  alt = "",
+  href
 } = Astro.props;
 ---
 
-<article class="card">
+<a class="card" href={href ?? "#"}>
   {image && (
     <img
       src={image}
@@ -27,4 +29,4 @@ const {
 
   <h3>{title}</h3>
   {description && <p>{description}</p>}
-</article>
+</a>
